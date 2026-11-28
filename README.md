@@ -3,7 +3,7 @@
 
 - 🔭 I'm currently working on umkm,portofolio
 - ⚡ Fun fact: i like gym
-- i am like japan 🎌
+-  i am like japan 🎌
 
 ### Connect with me:
 
