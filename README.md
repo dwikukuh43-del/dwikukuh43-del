@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Kukuh Dwi Setiadi</h1>
 <h3 align="center">A passionate developer from Indonesia</h3>
 
-- 🔭 I'm currently working on **isi proyek kamu**
-- ⚡ Fun fact: isi sendiri di sini
+- 🔭 I'm currently working on umkm,portofolio
+- ⚡ Fun fact: i like gym
 
 ### Connect with me:
 
