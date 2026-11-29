@@ -40,7 +40,7 @@ tanya_saya_tentang: [HTML, CSS, JavaScript]
 ## 🗺️ Roadmap Belajar
 
 - [x] Membuat profil GitHub
-- [x][ ] Menyelesaikan website pertama dengan HTML, CSS, dan JavaScript
+- [x] Menyelesaikan website pertama dengan HTML, CSS, dan JavaScript
 - [x] Mengunggah proyek ke GitHub
 - [x] Mempelajari framework web
 
