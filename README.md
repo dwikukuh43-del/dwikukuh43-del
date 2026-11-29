@@ -4,8 +4,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tagline%20Singkat%20%E2%80%A2%20Keahlian%20%E2%80%A2%20Passion&descAlignY=58&descSize=19" width="100%"/>
 
 <!-- Animasi mengetik: ganti teks di bagian lines= (pisahkan dengan ; dan spasi jadi +) -->
-<a href="https://github.com/USERNAME_GITHUB_KAMU">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;Profesi+atau+Peran+Kamu;Hal+yang+Sedang+Kamu+Pelajari;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
+<a href="https://github.com/dwikukuh43-del">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;saya+mahasiswa+inromatika+UIN K.H. Abdurrahman Wahid Pekalongan;Saya+sedang+belajar+membuat+Websaite;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -36,13 +36,13 @@
 const saya = {
     nama: "KUKUH DWI SETIADI",
     peran: "Web Developer / Designer / dll",
-    passion: ["Passion 1", "Passion 2", "Passion 3"],
+    passion: "Passion 1", "Passion 2", "Passion 3",
     filosofi: "Kutipan atau motto hidup kamu",
     sedangDibangun: "Proyek yang sedang kamu kerjakan",
-    tanyaSayaTentang: ["JavaScript", "Python", "Topik lain"],
+    tanyaSayaTentang:"JavaScript", "Python", "Topik lain",
     kontak: {
-        instagram: "@USERNAME_IG",
-        email: "EMAIL_KAMU@gmail.com"
+        instagram: "Gada",
+        email: "no email"
     }
 };
 ```
@@ -71,22 +71,6 @@ const saya = {
   </tr>
 </table>
 
----
-
-### 📊 Statistik GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_KAMU&show_icons=true&theme=tokyonight&border_radius=12" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB_KAMU&layout=compact&theme=tokyonight&border_radius=12" height="175"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=USERNAME_GITHUB_KAMU&theme=tokyonight&border_radius=12" alt="GitHub Streak" width="85%" />
-
-</div>
-
----
 
 ### 🏆 Trofi
 
