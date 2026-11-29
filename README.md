@@ -27,9 +27,9 @@ const saya = {
     nama: "KUKUH DWI SETIADI",
     peran: "Mahasiswa Informatika",
     kampus: "UIN K.H. Abdurrahman Wahid Pekalongan",
-    passion: ["Coding", "Web Development", "Belajar hal baru"],
+    passion: "Coding", "Web Development", "Belajar hal baru",
     sedangDipelajari: "Membuat website",
-    tanyaSayaTentang: ["HTML", "CSS", "JavaScript"]
+    tanyaSayaTentang: "HTML", "CSS", "JavaScript"
 };
 ```
 
