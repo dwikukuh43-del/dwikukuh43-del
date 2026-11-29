@@ -5,7 +5,7 @@
 
 <!-- Animasi mengetik: ganti teks di bagian lines= (pisahkan dengan ; dan spasi jadi +) -->
 <a href="https://github.com/dwikukuh43-del">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;saya+mahasiswa+inromatika+UIN K.H. Abdurrahman Wahid Pekalongan;Saya+sedang+belajar+membuat+Websaite;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
+font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;saya+mahasiswa+inromatika+UIN K.H. Abdurrahman Wahid Pekalongan;Saya+sedang+belajar+membuat+Websaite;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
 </a>
 
 <p align="center">
