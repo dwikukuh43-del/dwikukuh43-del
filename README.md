@@ -1,83 +1,53 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mahasiswa%20Informatika%20%E2%80%A2%20Belajar%20Web%20Development&descAlignY=58&descSize=19" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,50:134e4a,100:0d9488&height=230&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=46&fontColor=ccfbf1&animation=fadeIn&fontAlignY=40&desc=Informatika%20%E2%80%A2%20Web%20Learner%20%E2%80%A2%20Always%20Building&descAlignY=62&descSize=18" width="100%"/>
 
 <a href="https://github.com/dwikukuh43-del">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=800&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;Mahasiswa+Informatika+UIN+K.H.+Abdurrahman+Wahid+Pekalongan;Saya+sedang+belajar+membuat+website;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=5EEAD4&center=true&vCenter=true&width=800&height=50&lines=%24+whoami;Kukuh+Dwi+Setiadi;%24+status;Mahasiswa+Informatika+%40+UIN+K.H.+Abdurrahman+Wahid+Pekalongan;%24+now+learning;Membuat+website+dari+nol;%24+echo+%22Selamat+datang!%22" alt="Typing SVG" />
 </a>
 
-<p align="center">
-  <a href="https://github.com/dwikukuh43-del" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dwikukuh43-del&label=Profile%20Views&color=f97316&style=flat-square" alt="Profile Views" />
-</p>
+<a href="https://github.com/dwikukuh43-del" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-dwikukuh43--del-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=dwikukuh43-del&label=Views&color=14b8a6&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-### 💫 Tentang Saya
+## 👨‍💻 Tentang Saya
 
-```javascript
-const saya = {
-    nama: "KUKUH DWI SETIADI",
-    peran: "Mahasiswa Informatika",
-    kampus: "UIN K.H. Abdurrahman Wahid Pekalongan",
-    passion: "Coding", "Web Development", "Belajar hal baru",
-    sedangDipelajari: "Membuat website",
-    tanyaSayaTentang: "HTML", "CSS", "JavaScript"
-};
+```yaml
+nama: Kukuh Dwi Setiadi
+status: Mahasiswa Informatika
+kampus: UIN K.H. Abdurrahman Wahid Pekalongan
+sedang_belajar: Membuat website
+tanya_saya_tentang: [HTML, CSS, JavaScript]
 ```
 
 ---
 
-### 🛠️ Tech Stack
-
-<table>
-  <tr>
-    <td width="33%" align="center"><strong>💻 Bahasa Pemrograman</strong></td>
-    <td width="33%" align="center"><strong>🌐 Web</strong></td>
-    <td width="33%" align="center"><strong>🎨 Desain & Tools</strong></td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,js,java" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,react,nodejs" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=figma,ps,git" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🎯 Sedang Dipelajari
+## 🧰 Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,react,nodejs,git,github,figma,ps&theme=dark" alt="Tech Stack" />
 </div>
 
-<br/>
+---
 
-- 🌐 Membuat website dari nol dengan HTML, CSS, dan JavaScript
-- 📚 Kuliah Informatika di UIN K.H. Abdurrahman Wahid Pekalongan
-- 🚀 Target: menyelesaikan proyek website pertama dan mengunggahnya ke GitHub
+## 🗺️ Roadmap Belajar
+
+- [x] Membuat profil GitHub
+- [ ] Menyelesaikan website pertama dengan HTML, CSS, dan JavaScript
+- [ ] Mengunggah proyek ke GitHub
+- [ ] Mempelajari framework web
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d9488,50:134e4a,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
