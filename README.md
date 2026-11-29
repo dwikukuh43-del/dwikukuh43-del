@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Banner animasi: ganti NAMA_KAMU, tagline, dan warna (customColorList) sesuka hati -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=NAMA%20KAMU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tagline%20Singkat%20%E2%80%A2%20Keahlian%20%E2%80%A2%20Passion&descAlignY=58&descSize=19" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tagline%20Singkat%20%E2%80%A2%20Keahlian%20%E2%80%A2%20Passion&descAlignY=58&descSize=19" width="100%"/>
 
 <!-- Animasi mengetik: ganti teks di bagian lines= (pisahkan dengan ; dan spasi jadi +) -->
-<a href="https://github.com/dwikukuh43-del">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+NAMA_KAMU;Profesi+atau+Peran+Kamu;Hal+yang+Sedang+Kamu+Pelajari;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
+<a href="https://github.com/USERNAME_GITHUB_KAMU">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;Profesi+atau+Peran+Kamu;Hal+yang+Sedang+Kamu+Pelajari;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -37,8 +37,8 @@ const saya = {
     nama: "KUKUH DWI SETIADI",
     peran: "Web Developer / Designer / dll",
     passion: ["Passion 1", "Passion 2", "Passion 3"],
-    filosofi: "JADILAH DIRI SENDIRI",
-    sedangDibangun: "ALL WEB",
+    filosofi: "Kutipan atau motto hidup kamu",
+    sedangDibangun: "Proyek yang sedang kamu kerjakan",
     tanyaSayaTentang: ["JavaScript", "Python", "Topik lain"],
     kontak: {
         instagram: "@USERNAME_IG",
