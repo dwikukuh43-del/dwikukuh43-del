@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20,24&height=220&section=header&text=Rizal%20Khaerul%20Anam&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Crafting%20Code%20%E2%80%A2%20Designing%20Visuals%20%E2%80%A2%20Building%20Ideas&descAlignY=58&descSize=19" width="100%"/>
 
 <!-- Typing Animation -->
-<a href="https://github.com/Rizalkhaerulanam-hub">
+<a href="https://github.com/dwikukuh43-del">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=620&lines=%F0%9F%91%8B+Hi+there!+I'm+Rizal+Khaerul+Anam;%F0%9F%92%BB+Software+%26+Web+Developer;%F0%9F%8E%A8+Digital+Designer+%26+3D+Enthusiast;%E2%9A%A1+Always+Exploring+%26+Creating+Cool+Stuff!;%F0%9F%9A%80+Welcome+to+my+creative+space!" alt="Typing SVG" />
 </a>
 
@@ -12,7 +12,7 @@
   <a href="https://instagram.com/_khaeruull" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://tiktok.com/@_khaeruull" target="_blank">
+  <a href="" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
   </a>
   <a href="mailto:rizalkhaerulanam@gmail.com" target="_blank">
