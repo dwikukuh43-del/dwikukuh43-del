@@ -1,29 +1,21 @@
 <div align="center">
 
-<!-- Banner animasi: ganti NAMA_KAMU, tagline, dan warna (customColorList) sesuka hati -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tagline%20Singkat%20%E2%80%A2%20Keahlian%20%E2%80%A2%20Passion&descAlignY=58&descSize=19" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=KUKUH%20DWI%20SETIADI&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mahasiswa%20Informatika%20%E2%80%A2%20Belajar%20Web%20Development&descAlignY=58&descSize=19" width="100%"/>
 
-<!-- Animasi mengetik: ganti teks di bagian lines= (pisahkan dengan ; dan spasi jadi +) -->
 <a href="https://github.com/dwikukuh43-del">
-font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;saya+mahasiswa+inromatika+UIN K.H. Abdurrahman Wahid Pekalongan;Saya+sedang+belajar+membuat+Websaite;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=800&lines=Halo!+Saya+Kukuh+Dwi+Setiadi;Mahasiswa+Informatika+UIN+K.H.+Abdurrahman+Wahid+Pekalongan;Saya+sedang+belajar+membuat+website;Selamat+datang+di+profil+saya!" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <a href="https://instagram.com/USERNAME_IG" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:EMAIL_KAMU@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/dwikukuh43-del" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=USERNAME_GITHUB_KAMU&label=Profile%20Views&color=f97316&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=dwikukuh43-del&label=Profile%20Views&color=f97316&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/USERNAME_GITHUB_KAMU?label=Followers&logo=github&style=flat-square&color=24292e" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/followers/dwikukuh43-del?label=Followers&logo=github&style=flat-square&color=24292e" alt="GitHub Followers" />
 </p>
 
 </div>
@@ -35,15 +27,11 @@ font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=tr
 ```javascript
 const saya = {
     nama: "KUKUH DWI SETIADI",
-    peran: "Web Developer / Designer / dll",
-    passion: "Passion 1", "Passion 2", "Passion 3",
-    filosofi: "Kutipan atau motto hidup kamu",
-    sedangDibangun: "Proyek yang sedang kamu kerjakan",
-    tanyaSayaTentang:"JavaScript", "Python", "Topik lain",
-    kontak: {
-        instagram: "Gada",
-        email: "no email"
-    }
+    peran: "Mahasiswa Informatika",
+    kampus: "UIN K.H. Abdurrahman Wahid Pekalongan",
+    passion: ["Coding", "Web Development", "Belajar hal baru"],
+    sedangDipelajari: "Membuat website",
+    tanyaSayaTentang: ["HTML", "CSS", "JavaScript"]
 };
 ```
 
@@ -59,7 +47,6 @@ const saya = {
   </tr>
   <tr>
     <td align="center">
-      <!-- Daftar ikon: https://skillicons.dev (ganti isi i=...) -->
       <img src="https://skillicons.dev/icons?i=python,js,java" />
     </td>
     <td align="center">
@@ -71,21 +58,13 @@ const saya = {
   </tr>
 </table>
 
+---
 
 ### 🏆 Trofi
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME_GITHUB_KAMU&theme=tokyonight&row=1&column=7" width="95%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=dwikukuh43-del&theme=tokyonight&row=1&column=7" width="95%"/>
 </div>
-
----
-
-### 📌 Proyek Pilihan
-
-| Proyek | Deskripsi | Teknologi |
-|--------|-----------|-----------|
-| [Nama Proyek 1](https://github.com/USERNAME_GITHUB_KAMU/repo-1) | Deskripsi singkat | Python |
-| [Nama Proyek 2](https://github.com/USERNAME_GITHUB_KAMU/repo-2) | Deskripsi singkat | JavaScript |
 
 ---
 
