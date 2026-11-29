@@ -14,8 +14,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dwikukuh43-del&label=Profile%20Views&color=f97316&style=flat-square" alt="Profile Views" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/dwikukuh43-del?label=Followers&logo=github&style=flat-square&color=24292e" alt="GitHub Followers" />
 </p>
 
 </div>
